@@ -1,0 +1,7 @@
+# ZORKA — robots.txt
+# Allow all crawlers full access to the static site.
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+Sitemap: https://zorka-restaurant.example/sitemap.xml

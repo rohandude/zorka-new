@@ -1,0 +1,152 @@
+/* ==========================================================================
+   ZORKA — ANIMATIONS
+   Keyframes + base states for GSAP-driven reveals. GSAP handles the actual
+   tweening (see js/animation.js); these classes provide the pre-animation
+   starting state and pure-CSS fallbacks/loops.
+   ========================================================================== */
+
+/* Reveal items start invisible/offset; GSAP animates them into view.
+   If JS fails to load, remove the hidden state after a short delay via
+   the .no-js fallback below so content is never permanently hidden. */
+.reveal-item {
+  opacity: 0;
+  transform: translateY(50px);
+}
+
+.reveal-fade {
+  opacity: 0;
+}
+
+.reveal-scale {
+  opacity: 0;
+  transform: scale(0.9);
+}
+
+/* If JS never initializes GSAP (blocked / failed), reveal everything */
+.no-js .reveal-item,
+.no-js .reveal-fade,
+.no-js .reveal-scale,
+.no-js .chef-signature {
+  opacity: 1 !important;
+  transform: none !important;
+  clip-path: none !important;
+}
+
+/* ---------- Marquee ---------- */
+@keyframes marquee-left {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes marquee-right {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
+
+/* ---------- Floating garnish / scroll bounce ---------- */
+@keyframes float-y {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-14px); }
+}
+
+.float-animation {
+  animation: float-y 5s ease-in-out infinite;
+}
+
+@keyframes bounce-y {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(8px); }
+}
+
+/* ---------- Glow pulse ---------- */
+@keyframes glow-pulse {
+  0%, 100% { box-shadow: 0 0 20px rgba(245, 158, 11, 0.2); }
+  50% { box-shadow: 0 0 40px rgba(245, 158, 11, 0.4); }
+}
+
+.glow-pulse { animation: glow-pulse 3s ease-in-out infinite; }
+
+/* ---------- Ripple ---------- */
+@keyframes ripple-anim {
+  to {
+    transform: scale(2.5);
+    opacity: 0;
+  }
+}
+
+/* ---------- Preloader particle drift ---------- */
+@keyframes drift {
+  0% { transform: translate(0, 0); opacity: 0; }
+  20% { opacity: 1; }
+  100% { transform: translate(var(--dx, 20px), -60px); opacity: 0; }
+}
+
+/* ---------- Spin (used for loading states) ---------- */
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.spin { animation: spin 1s linear infinite; }
+
+/* ---------- Ken Burns (slow zoom for hero/backgrounds) ---------- */
+@keyframes ken-burns {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.12); }
+}
+
+.ken-burns {
+  animation: ken-burns 18s ease-out forwards;
+}
+
+/* ---------- Steam wisps (hero decorative rising smoke) ---------- */
+@keyframes steam-rise {
+  0% { transform: translateY(0) translateX(0) scale(0.85); opacity: 0; }
+  20% { opacity: 0.7; }
+  50% { transform: translateY(-60px) translateX(8px) scale(1.05); opacity: 0.5; }
+  100% { transform: translateY(-160px) translateX(-6px) scale(1.3); opacity: 0; }
+}
+
+/* ---------- Shine sweep on cards ---------- */
+.shine-sweep {
+  position: relative;
+  overflow: hidden;
+}
+
+.shine-sweep::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255,255,255,0.08), transparent);
+  transform: skewX(-20deg);
+  transition: left 0.75s ease;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.shine-sweep:hover::before {
+  left: 125%;
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .reveal-item,
+  .reveal-fade,
+  .reveal-scale {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .chef-signature {
+    clip-path: none !important;
+  }
+}

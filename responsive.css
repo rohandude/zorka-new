@@ -1,0 +1,110 @@
+/* ==========================================================================
+   ZORKA — RESPONSIVE OVERRIDES
+   Mobile-first base styles live in style.css using clamp()/fluid units.
+   This file handles STRUCTURAL changes per breakpoint (grid columns,
+   layout direction, show/hide) per the Design System behavior matrix.
+
+   Breakpoints:
+   0–375   Mobile Small
+   376–767 Mobile
+   768–1023 Tablet
+   1024–1439 Desktop
+   1440–1919 Large Desktop
+   1920+   Ultra Wide
+   ========================================================================== */
+
+/* ============================= ULTRA WIDE ================================ */
+/* Categories/dishes/combos/gallery are intentionally small, fixed-count
+   grids (4/2/2/2) — they already look correct at every width without
+   extra breakpoint overrides here. */
+
+/* ============================= DESKTOP (below large desktop) ============= */
+/* (no overrides currently needed) */
+
+/* ============================= TABLET & BELOW (<=1023px) ================= */
+@media (max-width: 1023px) {
+  .navbar-links,
+  .navbar-actions .btn { display: none; }
+
+  .navbar-toggle { display: flex; }
+
+  .story-grid,
+  .chef-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-10, 40px);
+  }
+
+  .chef-grid .chef-image-col { order: -1; max-width: 420px; margin: 0 auto; }
+  .story-grid .story-image-wrap { order: -1; }
+
+  .stats-strip { grid-template-columns: repeat(2, 1fr); gap: var(--space-8); }
+
+  .trust-badges { grid-template-columns: repeat(2, 1fr); }
+
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+
+  .modal-card { grid-template-columns: 1fr; }
+  .modal-image-wrap { min-height: 220px; }
+}
+
+/* ============================= MOBILE (<=767px) =========================== */
+@media (max-width: 767px) {
+  :root { --header-height: 72px; }
+
+  .section-header { margin-bottom: var(--space-10, 40px); }
+
+  .hero-ctas { flex-direction: column; width: 100%; }
+  .hero-ctas .btn { width: 100%; }
+
+  .story-grid { gap: var(--space-8); }
+  .stats-strip { grid-template-columns: repeat(2, 1fr); padding-top: var(--space-8); margin-top: var(--space-16); }
+
+  .dishes-grid { grid-template-columns: 1fr; }
+
+  .categories-grid { grid-template-columns: repeat(2, 1fr); gap: var(--space-3); }
+  .category-name { font-size: 11px; }
+
+  .chef-features { grid-template-columns: 1fr; }
+
+  .gallery-filters { justify-content: flex-start; overflow-x: auto; flex-wrap: nowrap; padding-bottom: var(--space-2); }
+
+  .trust-badges { grid-template-columns: 1fr 1fr; }
+
+  .reservation-form { grid-template-columns: 1fr; }
+
+  .footer-grid { grid-template-columns: 1fr; gap: var(--space-8); }
+
+  .footer-newsletter { flex-direction: column; }
+  .footer-newsletter-btn { width: 100%; }
+
+  .modal-nutrition { grid-template-columns: repeat(2, 1fr); }
+
+  .marquee-track-left,
+  .marquee-track-right { gap: var(--space-4); }
+
+  .testimonial-card { width: 280px; padding: var(--space-6); }
+}
+
+/* ============================= MOBILE SMALL (<=375px) ====================== */
+@media (max-width: 375px) {
+  .categories-grid { grid-template-columns: 1fr 1fr; }
+  .combos-grid { grid-template-columns: 1fr; }
+  .stats-strip { grid-template-columns: 1fr 1fr; }
+}
+
+/* ============================= TOUCH DEVICES =============================== */
+@media (hover: none) {
+  .category-card:hover,
+  .combo-card:hover,
+  .dish-card:hover,
+  .why-card:hover,
+  .gallery-item:hover img {
+    transform: none;
+  }
+
+  .float-animation,
+  .glow-pulse { animation: none; }
+
+  body { -webkit-overflow-scrolling: touch; }
+}

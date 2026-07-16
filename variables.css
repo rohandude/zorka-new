@@ -1,0 +1,138 @@
+/* ==========================================================================
+   ZORKA — DESIGN TOKENS
+   Single source of truth for all design values. Do not hardcode colors,
+   spacing, or radii elsewhere — reference these custom properties.
+   ========================================================================== */
+
+:root {
+  /* ---------- Backgrounds ---------- */
+  --bg-primary: #090909;
+  --bg-secondary: #151515;
+  --bg-card: #1F1F1F;
+  --bg-elevated: #2A2A2A;
+
+  /* ---------- Accents ---------- */
+  --accent-primary: #F59E0B;
+  --accent-primary-light: #FBBF24;
+  --accent-primary-dark: #D97706;
+  --accent-secondary: #FF6B35;
+  --accent-secondary-light: #FF8C5A;
+  --accent-success: #22C55E;
+
+  /* ---------- Text ---------- */
+  --text-primary: #FFFFFF;
+  --text-secondary: #E5E5E5;
+  --text-muted: #B8B8B8;
+  --text-disabled: #666666;
+
+  /* ---------- Glass ---------- */
+  --glass-bg: rgba(255, 255, 255, 0.03);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-highlight: rgba(255, 255, 255, 0.12);
+  --glass-bg-strong: rgba(31, 31, 31, 0.7);
+
+  /* ---------- Glows ---------- */
+  --glow-primary: rgba(245, 158, 11, 0.15);
+  --glow-primary-strong: rgba(245, 158, 11, 0.3);
+  --glow-secondary: rgba(255, 107, 53, 0.15);
+
+  /* ---------- Shadows ---------- */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.5);
+  --shadow-xl: 0 24px 64px rgba(0, 0, 0, 0.6);
+  --shadow-glow: 0 0 40px rgba(245, 158, 11, 0.15);
+  --shadow-glow-lg: 0 0 80px rgba(245, 158, 11, 0.1);
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(255, 255, 255, 0.05);
+
+  /* ---------- Radius ---------- */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-2xl: 40px;
+  --radius-full: 9999px;
+
+  /* ---------- Spacing ---------- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+  --space-32: 128px;
+  --space-40: 160px;
+  --space-48: 192px;
+
+  /* ---------- Typography ---------- */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-accent: 'Great Vibes', cursive;
+
+  /* Fluid type scale */
+  --font-hero: clamp(2.75rem, 8vw, 7.5rem);
+  --font-h1: clamp(2rem, 5vw, 4rem);
+  --font-h2: clamp(1.5rem, 3vw, 2.5rem);
+  --font-h3: clamp(1.25rem, 2vw, 1.75rem);
+  --font-body-size: clamp(0.875rem, 1vw, 1rem);
+
+  /* ---------- Transitions ---------- */
+  --transition-fast: 150ms ease;
+  --transition-normal: 300ms ease;
+  --transition-slow: 500ms ease;
+  --ease-premium: cubic-bezier(0.23, 1, 0.32, 1);
+
+  /* ---------- Gradients ---------- */
+  --gradient-primary: linear-gradient(135deg, #F59E0B 0%, #FF6B35 100%);
+  --gradient-hero: linear-gradient(to bottom, rgba(9,9,9,0.35) 0%, rgba(9,9,9,0.55) 55%, rgba(9,9,9,0.92) 100%);
+  --gradient-glow: radial-gradient(circle at center, rgba(245,158,11,0.1) 0%, transparent 70%);
+  --gradient-text: linear-gradient(135deg, #F59E0B 0%, #FF6B35 50%, #F59E0B 100%);
+  --gradient-card: linear-gradient(135deg, #1F1F1F 0%, #151515 100%);
+
+  /* ---------- Layout ---------- */
+  --container-max-width: 1320px;
+  --container-padding: 20px;
+  --section-padding: 60px 0;
+  --header-height: 84px;
+
+  /* ---------- Z-Index scale ---------- */
+  --z-preloader: 9999;
+  --z-cursor: 9998;
+  --z-mobile-menu: 9997;
+  --z-navigation: 1000;
+  --z-modal: 900;
+  --z-lightbox: 800;
+  --z-dropdown: 700;
+  --z-tooltip: 600;
+  --z-sticky: 500;
+  --z-content: 1;
+  --z-background: -1;
+}
+
+/* Mobile → Tablet */
+@media (min-width: 480px) {
+  :root { --grid-columns: 2; }
+}
+
+@media (min-width: 768px) {
+  :root {
+    --container-padding: 40px;
+    --section-padding: 80px 0;
+  }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+  :root {
+    --container-padding: 60px;
+    --section-padding: 120px 0;
+  }
+}
+
+/* Ultra wide */
+@media (min-width: 1920px) {
+  :root { --container-max-width: 1600px; }
+}

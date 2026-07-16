@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>ZORKA — Fine Dine Restaurant | Where Culinary Art Meets Unforgettable Moments</title>
+<meta name="description" content="ZORKA is a premium fine dining restaurant serving world-class dishes across 24+ cuisines. Explore our menu, exclusive offers, and reserve your table today.">
+<meta name="keywords" content="fine dining, restaurant, gourmet, ZORKA, reservations, luxury dining, New Delhi restaurant">
+<meta name="author" content="ZORKA Restaurant">
+<link rel="canonical" href="https://zorka-restaurant.example/">
+
+<!-- Open Graph -->
+<meta property="og:title" content="ZORKA — Fine Dine Restaurant">
+<meta property="og:description" content="Where Culinary Art Meets Unforgettable Moments. Reserve your table at ZORKA today.">
+<meta property="og:image" content="assets/images/hero/zorka-og-image.webp">
+<meta property="og:url" content="https://zorka-restaurant.example/">
+<meta property="og:type" content="website">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ZORKA — Fine Dine Restaurant">
+<meta name="twitter:description" content="Where Culinary Art Meets Unforgettable Moments.">
+<meta name="twitter:image" content="assets/images/hero/zorka-og-image.webp">
+
+<!-- Favicons -->
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/icons/favicon-48x48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="assets/icons/favicon-96x96.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icons/android-chrome-192x192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="assets/icons/android-chrome-512x512.png">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#090909">
+<meta name="msapplication-TileColor" content="#F59E0B">
+<meta name="msapplication-TileImage" content="assets/icons/mstile-150x150.png">
+<meta name="msapplication-config" content="browserconfig.xml">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="ZORKA">
+<meta name="format-detection" content="telephone=no">
+
+<!-- Preconnect -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://unpkg.com">
+<link rel="preconnect" href="https://cdnjs.cloudflare.com">
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<!-- Largest Contentful Paint optimization: the hero background is the
+     page's LCP element, so it's preloaded at highest priority. -->
+<link rel="preload" as="image" href="assets/images/hero/hero-background.webp" fetchpriority="high">
+
+<!-- Styles -->
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+<!-- Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "ZORKA",
+  "description": "Fine Dine Restaurant — Where Culinary Art Meets Unforgettable Moments.",
+  "url": "https://zorka-restaurant.example/",
+  "telephone": "+91-98765-43210",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "123 Food Street, Culinary District",
+    "addressLocality": "Mumbai",
+    "addressRegion": "Maharashtra",
+    "postalCode": "400001",
+    "addressCountry": "IN"
+  },
+  "openingHours": "Mo-Su 11:00-23:00",
+  "priceRange": "$$$",
+  "servesCuisine": ["Italian", "Indian", "Chinese", "Continental", "Mexican", "Thai"],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "1200"
+  }
+}
+</script>
+</head>
+<body>
+
+<a href="#main-content" class="skip-link">Skip to content</a>
+
+<!-- ==================== SCROLL PROGRESS ==================== -->
+<div class="scroll-progress" aria-hidden="true"></div>
+
+<!-- ==================== CUSTOM CURSOR ==================== -->
+<div class="custom-cursor" aria-hidden="true"></div>
+
+<!-- ==================== PRELOADER ==================== -->
+<div class="preloader" id="preloader" role="status" aria-label="Loading">
+  <div class="preloader-logo">ZORKA</div>
+  <div class="preloader-bar-track"><div class="preloader-bar-fill"></div></div>
+  <div class="preloader-text">Preparing something delicious…</div>
+  <div class="preloader-percent">0%</div>
+</div>
+
+<!-- ==================== NAVIGATION ==================== -->
+<header class="navbar" id="navbar">
+  <div class="container navbar-inner">
+    <a href="#main-content" class="navbar-logo">
+      ZORKA<small>The Art of Fine Dine</small>
+    </a>
+
+    <nav aria-label="Primary">
+      <ul class="navbar-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#categories">Menu</a></li>
+        <li><a href="#chef">About</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="navbar-actions">
+      <a href="#contact" class="btn btn-primary btn-sm ripple-btn">Reserve Table</a>
+      <button class="navbar-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile full-screen menu -->
+<nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+  <ul class="mobile-menu-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#categories">Menu</a></li>
+    <li><a href="#chef">About</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="mobile-menu-contact">
+    <p>+91 98765 43210</p>
+    <p><a href="mailto:hello@zorka.com">hello@zorka.com</a></p>
+  </div>
+</nav>
+
+<main id="main-content">
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img class="ken-burns" src="assets/images/hero/hero-background.webp" alt="Elegant candlelit ZORKA dining room with warm ambient lighting" width="1920" height="1080" fetchpriority="high">
+    </div>
+    <div class="hero-overlay"></div>
+
+    <!-- Decorative steam wisps (purely visual, CSS-driven) -->
+    <div class="hero-steam" aria-hidden="true">
+      <span class="steam-wisp steam-wisp--1"></span>
+      <span class="steam-wisp steam-wisp--2"></span>
+      <span class="steam-wisp steam-wisp--3"></span>
+    </div>
+
+    <div class="hero-parallax-layer" data-parallax-depth="0.03">
+      <img class="hero-float hero-float--1 float-animation" src="assets/images/hero/float-rosemary.png" alt="" aria-hidden="true">
+      <img class="hero-float hero-float--2 float-animation" src="assets/images/hero/float-chili.png" alt="" aria-hidden="true">
+      <img class="hero-float hero-float--3 float-animation" src="assets/images/hero/float-lemon.png" alt="" aria-hidden="true">
+      <img class="hero-float hero-float--4 float-animation" src="assets/images/hero/float-basil.png" alt="" aria-hidden="true">
+    </div>
+
+    <div class="hero-content">
+      <span class="hero-label">Fine Dine Restaurant</span>
+      <h1 class="hero-title">ZORKA</h1>
+      <p class="hero-subtitle">Where Culinary Art Meets<br>Unforgettable Moments</p>
+      <div class="hero-ctas">
+        <a href="#categories" class="btn btn-primary ripple-btn">🍽️ Explore Menu</a>
+        <a href="#contact" class="btn btn-secondary ripple-btn">📅 Reserve Table</a>
+      </div>
+      <p class="hero-social-proof">
+        <span>⭐ 4.9 Rating</span><span class="dot"></span>
+        <span>12,000+ Happy Guests</span><span class="dot"></span>
+        <span>100% Vegetarian</span>
+      </p>
+    </div>
+
+    <a href="#story" class="hero-scroll">
+      <span class="hero-scroll-icon"><i data-lucide="chevron-down"></i></span>
+      Scroll Down
+    </a>
+  </section>
+
+  <!-- ==================== OUR STORY ==================== -->
+
+  <section class="section story reveal-section" id="story">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-copy">
+          <span class="section-label reveal-item">Our Story</span>
+          <h2 class="section-title reveal-item">A Legacy of Culinary Excellence</h2>
+          <p class="story-text reveal-item">At ZORKA, we blend passion, tradition, and innovation to create unforgettable dining experiences. Every dish tells a story — of the farms it came from, the hands that prepared it, and the moments it's meant to be shared in.</p>
+          <div class="story-cta reveal-item">
+            <a href="#chef" class="btn btn-outline ripple-btn">Read More</a>
+          </div>
+        </div>
+        <div class="story-image-wrap reveal-item">
+          <img src="assets/images/hero/signature-plating.webp" alt="Chef's signature plated dish with rising steam" width="800" height="680" loading="lazy">
+          <div class="story-badge">
+            <strong>10+</strong>
+            <span>Years of<br>Excellence</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-strip">
+        <div class="stat-item reveal-item">
+          <div class="stat-number" data-target="10" data-suffix="+">0</div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+        <div class="stat-item reveal-item">
+          <div class="stat-number" data-target="50" data-suffix="+">0</div>
+          <div class="stat-label">Expert Chefs</div>
+        </div>
+        <div class="stat-item reveal-item">
+          <div class="stat-number" data-target="15" data-suffix="K+">0</div>
+          <div class="stat-label">Happy Customers</div>
+        </div>
+        <div class="stat-item reveal-item">
+          <div class="stat-number" data-target="25" data-suffix="+">0</div>
+          <div class="stat-label">Awards Won</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SIGNATURE DISHES ==================== -->
+  <section class="section reveal-section" id="signature-dishes" aria-labelledby="dishes-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label reveal-item">Signature Dishes</span>
+        <h2 class="section-title reveal-item" id="dishes-heading">Chef's Special Creations</h2>
+        <p class="section-subtext reveal-item">The dishes that define our kitchen — crafted with precision, plated with pride.</p>
+      </div>
+
+      <div class="dishes-grid" id="dishesGrid">
+        <!-- Rendered by menu.js from js/data.js -->
+      </div>
+
+      <div class="dishes-cta reveal-item">
+        <button class="btn btn-outline ripple-btn" data-open-menu="all">View Full Menu</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TODAY'S OFFERS ==================== -->
+  <section class="section offers reveal-section" id="offers" aria-labelledby="offers-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label reveal-item">Today's Offers</span>
+        <h2 class="section-title reveal-item" id="offers-heading">Exclusive Deals for You</h2>
+        <p class="section-subtext reveal-item">Handpicked deals for our food lovers, updated daily.</p>
+      </div>
+
+      <div class="offers-slider-wrap reveal-item">
+        <button class="slider-arrow slider-arrow--prev" id="offersPrev" aria-label="Previous offers">
+          <i data-lucide="chevron-left"></i>
+        </button>
+        <div class="offers-track" id="offersTrack">
+          <!-- Rendered by menu.js -->
+        </div>
+        <button class="slider-arrow slider-arrow--next" id="offersNext" aria-label="Next offers">
+          <i data-lucide="chevron-right"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOD CATEGORIES ==================== -->
+  <section class="section reveal-section" id="categories" aria-labelledby="categories-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label reveal-item">Explore</span>
+        <h2 class="section-title reveal-item" id="categories-heading">Our Vegetarian Menu</h2>
+        <p class="section-subtext reveal-item">From wood-fired pizzas to handcrafted desserts — find your craving.</p>
+      </div>
+
+      <div class="categories-grid" id="categoriesGrid">
+        <!-- Rendered by menu.js -->
+      </div>
+
+      <div class="categories-cta reveal-item">
+        <button class="btn btn-primary ripple-btn" data-open-menu="all">View All Menu</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== COMBO MEALS ==================== -->
+  <section class="section combos reveal-section" id="combos" aria-labelledby="combos-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label reveal-item">Combo Meals</span>
+        <h2 class="section-title reveal-item" id="combos-heading">Perfect Combos for Every Occasion</h2>
+        <p class="section-subtext reveal-item">Curated meals designed for sharing and saving.</p>
+      </div>
+
+      <div class="combos-grid" id="combosGrid">
+        <!-- Rendered by menu.js -->
+      </div>
+
+      <div class="combos-cta reveal-item">
+        <button class="btn btn-outline ripple-btn" data-open-menu="all">View All Combos</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CHEF + WHY ZORKA ==================== -->
+  <section class="section reveal-section" id="chef" aria-labelledby="chef-heading">
+    <div class="container">
+      <div class="chef-grid">
+        <div class="chef-image-col reveal-item">
+          <div class="chef-image-wrap">
+            <img src="assets/images/chef/chef-arjun-malhotra.webp" alt="Chef Arjun Malhotra standing in the ZORKA kitchen, arms crossed" width="461" height="638" loading="lazy">
+          </div>
+          <div class="chef-facts">
+            <div class="chef-fact"><span class="chef-fact-icon"><i data-lucide="check"></i></span> 12+ Years Experience</div>
+            <div class="chef-fact"><span class="chef-fact-icon"><i data-lucide="check"></i></span> Fine Dining Specialist</div>
+            <div class="chef-fact"><span class="chef-fact-icon"><i data-lucide="check"></i></span> Award Winning Chef</div>
+          </div>
+        </div>
+
+        <div class="chef-copy reveal-item">
+          <span class="chef-label">Meet Our Chef</span>
+          <h2 class="chef-name" id="chef-heading">Chef Arjun Malhotra</h2>
+          <p class="chef-title">Executive Chef &amp; Culinary Director</p>
+          <p class="chef-bio">With over 12 years of culinary experience in fine dining, Chef Arjun brings passion, creativity, and unmatched expertise to every dish at ZORKA.</p>
+          <p class="chef-signature">Arjun Malhotra</p>
+        </div>
+
+        <div class="why-card-panel reveal-item">
+          <span class="section-label">Why Choose Us</span>
+          <h3 class="section-title section-title--panel">Why Choose ZORKA</h3>
+          <ul class="why-checklist" id="whyChecklist">
+            <!-- Rendered by menu.js -->
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TESTIMONIALS ==================== -->
+  <section class="section testimonials-section reveal-section" id="testimonials" aria-labelledby="testimonials-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label reveal-item">Loved by Thousands</span>
+        <h2 class="section-title reveal-item" id="testimonials-heading">Loved by Thousands</h2>
+        <p class="section-subtext reveal-item">What our guests are saying, in their own words.</p>
+      </div>
+    </div>
+
+    <div class="marquee-container reveal-item">
+      <div class="marquee-track-left" id="testimonialsRowA"></div>
+      <div class="marquee-track-right" id="testimonialsRowB"></div>
+    </div>
+
+    <div class="container">
+      <div class="trust-badges reveal-item">
+        <div class="trust-badge">
+          <div class="trust-badge-name">Google</div>
+          <div class="trust-badge-rating">4.9 ★★★★★</div>
+        </div>
+        <div class="trust-badge">
+          <div class="trust-badge-name">Zomato</div>
+          <div class="trust-badge-rating">4.8 ★★★★★</div>
+        </div>
+        <div class="trust-badge">
+          <div class="trust-badge-name">Swiggy</div>
+          <div class="trust-badge-rating">4.9 ★★★★★</div>
+        </div>
+        <div class="trust-badge">
+          <div class="trust-badge-name">Tripadvisor</div>
+          <div class="trust-badge-rating">5.0 ★★★★★</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== GALLERY ==================== -->
+  <section class="section reveal-section" id="gallery" aria-labelledby="gallery-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label reveal-item">Gallery</span>
+        <h2 class="section-title reveal-item" id="gallery-heading">Moments at ZORKA</h2>
+        <p class="section-subtext reveal-item">A visual journey through our kitchen, our dishes, and our guests.</p>
+      </div>
+
+      <div class="gallery-filters reveal-item" id="galleryFilters"></div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <!-- Rendered by menu.js -->
+      </div>
+
+      <div class="gallery-cta reveal-item">
+        <a href="https://instagram.com/zorka.food" target="_blank" rel="noopener noreferrer" class="link-underline">
+          Follow us on Instagram @zorka.food →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FAQ ==================== -->
+  <section class="section reveal-section" id="faq" aria-labelledby="faq-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label reveal-item">Got Questions?</span>
+        <h2 class="section-title reveal-item" id="faq-heading">Frequently Asked Questions</h2>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <!-- Rendered by menu.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== RESERVATION / CONTACT ==================== -->
+  <section class="section contact reveal-section" id="contact" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="reservation-card reveal-item">
+          <span class="reservation-label">Reserve Your Table</span>
+          <h2 class="reservation-title" id="contact-heading">Book Your Experience</h2>
+
+          <form class="reservation-form" id="reservationForm" novalidate>
+            <div class="form-group">
+              <label for="fullName" class="visually-hidden">Full Name</label>
+              <input type="text" id="fullName" class="form-input" placeholder="Full Name" required autocomplete="name">
+            </div>
+            <div class="form-group">
+              <label for="email" class="visually-hidden">Email Address</label>
+              <input type="email" id="email" class="form-input" placeholder="Email Address" required autocomplete="email">
+            </div>
+            <div class="form-group">
+              <label for="phone" class="visually-hidden">Phone Number</label>
+              <input type="tel" id="phone" class="form-input" placeholder="Phone Number" required autocomplete="tel">
+            </div>
+            <div class="form-group">
+              <label for="date" class="visually-hidden">Date</label>
+              <input type="date" id="date" class="form-input" required>
+            </div>
+            <div class="form-group">
+              <label for="time" class="visually-hidden">Time</label>
+              <input type="time" id="time" class="form-input" required>
+            </div>
+            <div class="form-group">
+              <label for="guests" class="visually-hidden">Guests</label>
+              <select id="guests" class="form-select" required>
+                <option value="">Guests</option>
+                <option>1 Guest</option>
+                <option>2 Guests</option>
+                <option>3–4 Guests</option>
+                <option>5–8 Guests</option>
+                <option>9+ Guests</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label for="specialRequest" class="visually-hidden">Special Request</label>
+              <textarea id="specialRequest" class="form-textarea" placeholder="Special Request (Optional)"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary form-submit ripple-btn">Reserve Now</button>
+            <div class="form-status" id="reservationStatus" role="status"></div>
+          </form>
+        </div>
+
+        <div class="contact-side">
+          <div class="contact-map">
+            <img src="assets/images/hero/map-placeholder.webp" alt="Map showing ZORKA restaurant location" loading="lazy" width="600" height="450">
+            <span class="contact-map-pin float-animation"><i data-lucide="map-pin"></i></span>
+          </div>
+
+          <div class="contact-info-card reveal-item">
+            <div class="contact-icon"><i data-lucide="map-pin"></i></div>
+            <div class="contact-title">Address</div>
+            <p class="contact-detail">123 Food Street, Culinary District<br>Mumbai, Maharashtra 400001</p>
+          </div>
+
+          <div class="contact-info-card reveal-item">
+            <div class="contact-icon"><i data-lucide="clock"></i></div>
+            <div class="contact-title">Opening Hours</div>
+            <p class="contact-detail">Mon – Sun: 7:00 AM – 11:00 PM</p>
+          </div>
+
+          <div class="contact-info-card reveal-item">
+            <div class="contact-icon"><i data-lucide="phone"></i></div>
+            <div class="contact-title">Contact</div>
+            <p class="contact-detail">
+              <a href="tel:+919876543210">+91 98765 43210</a><br>
+              <a href="mailto:hello@zorka.com">hello@zorka.com</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ==================== FOOTER ==================== -->
+<footer class="footer reveal-section">
+  <div class="footer-watermark" aria-hidden="true">ZORKA</div>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand reveal-item">
+        <div class="footer-logo">ZORKA</div>
+        <p class="footer-tagline">Brand of Food Lovers. Where culinary artistry meets unforgettable dining experiences.</p>
+        <div class="footer-social">
+          <a href="#" class="footer-social-link" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+          <a href="#" class="footer-social-link" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+          <a href="#" class="footer-social-link" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+          <a href="#" class="footer-social-link" aria-label="YouTube"><i data-lucide="youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-column reveal-item">
+        <div class="footer-column-title">Quick Links</div>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#chef">About Us</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column reveal-item">
+        <div class="footer-column-title">Menu</div>
+        <ul class="footer-links">
+          <li><a href="#categories">Food Menu</a></li>
+          <li><a href="#offers">Today's Offers</a></li>
+          <li><a href="#combos">Combo Meals</a></li>
+          <li><a href="#signature-dishes">Chef's Special</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column reveal-item">
+        <div class="footer-column-title">Contact</div>
+        <ul class="footer-links">
+          <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+          <li><a href="mailto:hello@zorka.com">hello@zorka.com</a></li>
+          <li>123 Food Street,<br>Culinary District, Mumbai</li>
+        </ul>
+      </div>
+    </div>
+
+    <form class="footer-newsletter reveal-item" id="newsletterForm">
+      <label for="newsletterEmail" class="visually-hidden">Email address</label>
+      <input type="email" id="newsletterEmail" class="footer-newsletter-input" placeholder="Enter your email for exclusive offers and updates" required>
+      <button type="submit" class="footer-newsletter-btn ripple-btn">Subscribe →</button>
+    </form>
+
+    <div class="footer-bottom reveal-item">
+      <span>© <span id="currentYear">2026</span> ZORKA Restaurant. All rights reserved.</span>
+      <a href="#" class="link-underline">Privacy Policy</a>
+      <a href="#" class="link-underline">Terms &amp; Conditions</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to top -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">
+  <i data-lucide="arrow-up"></i>
+</button>
+
+<!-- ==================== SCRIPTS ==================== -->
+<!-- Icons -->
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+
+<!-- Animation engine -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+
+<!-- Smooth scroll -->
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
+
+<!-- Text splitting for character-level hero animation -->
+<script src="https://unpkg.com/split-type@0.3.4/umd/index.min.js" defer></script>
+
+<!-- App scripts (order matters: utils/data → menu/modal → scroll/animation → main) -->
+<script src="js/utils.js" defer></script>
+<script src="js/data.js" defer></script>
+<script src="js/menu.js" defer></script>
+<script src="js/modal.js" defer></script>
+<script src="js/scroll.js" defer></script>
+<script src="js/animation.js" defer></script>
+<script src="js/main.js" defer></script>
+
+</body>
+</html>
